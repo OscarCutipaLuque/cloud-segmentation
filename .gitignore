@@ -1,0 +1,15 @@
+# Ignorar datos pesados
+data/
+*.tif
+*.TIF
+
+# Ignorar pesos del modelo
+*.pth
+*.pt
+
+# Entornos y caché
+__pycache__/
+*.pyc
+.venv/
+env/
+.ipynb_checkpoints/
