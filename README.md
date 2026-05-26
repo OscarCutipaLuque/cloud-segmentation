@@ -33,7 +33,7 @@ Para abordar los desafíos específicos de la teledetección espacial, este proy
 2. **Arquitectura U-Net:** Se implementó el modelo de segmentación semántica U-Net, aprovechando su estructura de *Encoder-Decoder* clásico. Sus *Skip Connections* son fundamentales para no perder la resolución espacial de los bordes difusos de las nubes durante la reconstrucción de la máscara.
 3. **Métricas para Clases Desbalanceadas:**
    Se implementó **Intersection over Union (IoU)** en lugar de *Global Accuracy*, penalizando fuertemente los falsos positivos (hallucinations) típicos en fondos satelitales dominantes (cielo/tierra).
-   
+
 ## 📂 Estructura del Repositorio
 
 El código está estructurado siguiendo buenas prácticas de ingeniería para facilitar la orquestación en servidores:
@@ -43,8 +43,6 @@ cloud-segmentation/
 ├── assets/                 # Imágenes para documentación
 ├── data/
 │   └── raw/                # Dataset multiespectral (Ignorado en git)
-├── notebooks/
-│   └── 01_evaluation.ipynb # Visualización y análisis final
 ├── reports/
 │   └── training_metrics.csv # Artefactos de validación del pipeline
 ├── src/
